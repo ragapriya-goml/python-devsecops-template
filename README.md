@@ -1,4 +1,4 @@
-# Python DevSecOps CI/CD Template
+# Python DevSecOps CI Template
 
 A production-ready DevSecOps template for Python projects with comprehensive security scanning, code quality checks, and automated CI pipeline.
 
