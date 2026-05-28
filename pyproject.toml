@@ -3,10 +3,22 @@ requires = ["setuptools>=45", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "python-template"
+name = "python-devsecops-template"
 version = "0.1.0"
 description = "Python DevSecOps CI Pipeline Template"
 requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pre-commit==4.0.1",
+    "ruff==0.8.4",
+    "bandit==1.8.0",
+    "pytest==8.3.4",
+    "pytest-cov==6.0.0",
+    "mypy==1.13.0",
+    "coverage==7.6.9",
+]
 
 [tool.pytest.ini_options]
 # Pytest configuration

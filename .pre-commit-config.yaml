@@ -15,10 +15,11 @@ repos:
       # Linting
       - id: ruff
         name: ruff 🧹
-        args: ["check", "--fix"]
+        args: ["check", "--fix", "-v"]
       # Formatting
       - id: ruff-format
         name: ruff-format 🧹
+        args: ["-v"]
 
   # Type checking with mypy
   - repo: https://github.com/pre-commit/mirrors-mypy
