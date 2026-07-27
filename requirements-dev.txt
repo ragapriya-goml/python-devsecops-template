@@ -9,6 +9,7 @@ ruff==0.8.4
 
 # Security scanning
 bandit==1.8.0
+semgrep==1.127.0
 
 # Testing
 pytest==8.3.4

@@ -29,6 +29,18 @@ repos:
         name: mypy 🔍
         args: ["--ignore-missing-imports", "--show-error-codes"]
 
+  # SAST with Semgrep (BLOCKS commits on security issues)
+  - repo: local
+    hooks:
+      - id: semgrep
+        name: semgrep (SAST) 🔬
+        entry: semgrep
+        language: system
+        types: [python]
+        files: \.py$
+        args: ["--config", "auto", "--error", "--quiet"]
+        pass_filenames: false
+
   # Python SAST with Bandit (BLOCKS commits on security issues)
   - repo: local
     hooks:
